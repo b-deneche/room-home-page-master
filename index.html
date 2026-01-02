@@ -6,27 +6,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- displays site properly based on user's device -->
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./sass/images/favicon-32x32.png" />
   <link rel="stylesheet" href="./sass/css/style.css">
-
   <title>Frontend Mentor | Room homepage</title>
 
 </head>
 
 <body>
   <header class="header ">
-    <nav class="nav-bar ">
+    <nav class="nav-bar transparent">
       <a class="logo" href="#"><img src="./sass/images/logo.svg" alt="logo" /></a>
-      <ul class="links ">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Shop</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Contact</a></li>
+      <ul class="links">
+        <li class="hidden"><a href="#">Home</a></li>
+        <li class="hidden"><a href="#">Shop</a></li>
+        <li class="hidden"><a href="#">About</a></li>
+        <li class="hidden"><a href="#">Contact</a></li>
       </ul>
-      <button type="button" class="menu_btn">
+      <button type="button" class="menu_btn visible" id="open">
         <img src="./sass/images/icon-hamburger.svg" alt="" class="menu">
       </button>
-      <button type="button" class="menu_btn">
+      <button type="button" class="menu_btn hidden" id="close">
         <img src="./sass/images/icon-close.svg" alt="" class="close">
       </button>
     </nav>
@@ -34,14 +33,14 @@
 
   <main class="main">
 
-    <section class="sec ">
+    <section class="sec" id="sec1">
       <img src="./sass/images/desktop-image-hero-1.jpg" class="hero" alt="Hero 1">
       <div class="arows">
-        <button type="button" class="btn-a">
-          <a href="#"><img src="./sass/images/icon-angle-left.svg" alt=""></a>
+        <button type="button" class="btn-a left">
+          <img src="./sass/images/icon-angle-left.svg" alt="">
         </button>
-        <button type="button" class="btn-a">
-          <a href="#"><img src="./sass/images/icon-angle-right.svg" alt=""></a>
+        <button type="button" class="btn-a right">
+          <img src="./sass/images/icon-angle-right.svg" alt="">
         </button>
       </div>
       <div class="content">
@@ -62,14 +61,14 @@
       </div>
     </section>
 
-    <section class="sec ">
+    <section class="sec hidden" id="sec2">
       <img src="./sass/images/desktop-image-hero-2.jpg" class="hero" alt="Hero 2">
       <div class="arows">
-        <button type="button" class="btn-a">
-          <a href="#"><img src="./sass/images/icon-angle-left.svg" alt=""></a>
+        <button type="button" class="btn-a left">
+          <img src="./sass/images/icon-angle-left.svg" alt="">
         </button>
-        <button type="button" class="btn-a">
-          <a href="#"><img src="./sass/images/icon-angle-right.svg" alt=""></a>
+        <button type="button" class="btn-a right">
+          <img src="./sass/images/icon-angle-right.svg" alt="">
         </button>
       </div>
       <div class="content">
@@ -90,14 +89,14 @@
       </div>
     </section>
 
-    <section class="sec ">
+    <section class="sec hidden" id="sec3">
       <img src="./sass/images/desktop-image-hero-3.jpg" class="hero" alt="Hero 3">
       <div class="arows">
-        <button type="button" class="btn-a">
-          <a href="#"><img src="./sass/images/icon-angle-left.svg" alt=""></a>
+        <button type="button" class="btn-a left">
+          <img src="./sass/images/icon-angle-left.svg" alt="">
         </button>
-        <button type="button" class="btn-a">
-          <a href="#"><img src="./sass/images/icon-angle-right.svg" alt=""></a>
+        <button type="button" class="btn-a right">
+          <img src="./sass/images/icon-angle-right.svg" alt="">
         </button>
       </div>
       <div class="content">
@@ -120,7 +119,7 @@
       </div>
     </section>
 
-    <section class="sec">
+    <section class="About">
       <img src="./sass/images/image-about-dark.jpg" class="hero" alt="About">
       <div class="c-about">
         <h2>
@@ -149,6 +148,7 @@
       >. Coded by <a href="#">Your Name Here</a>.
     </div>
     -->
+  <script src="./sass/script.js"></script>
 </body>
 
 </html>

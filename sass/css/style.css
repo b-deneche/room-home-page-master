@@ -10,12 +10,6 @@
   font-style: normal;
 }
 
-html {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
 body {
   font-size: clamp(15px, 1rem + 1vw, 16px);
   height: 100vh;
@@ -55,16 +49,17 @@ body a {
   position: relative;
   top: 0;
   left: 0;
+  z-index: 1;
   background-color: transparent;
   height: 3rem;
   align-items: center;
-  justify-content: flex-start;
-  gap: 2rem;
+  justify-content: space-between;
+  margin: 0;
   padding: 2rem 1rem;
   color: hsl(0, 100%, 100%);
+  border: none;
 }
 .nav-bar .logo {
-  justify-content: flex-start;
   align-items: center;
 }
 .nav-bar .menu_btn {
@@ -80,25 +75,26 @@ body a {
 }
 .nav-bar .links {
   list-style: none;
-  width: 100%;
+  width: 70%;
   justify-content: flex-end;
-  gap: 3rem;
+  border: none;
   background-color: transparent;
 }
 .nav-bar .links li {
   display: block;
+  margin-right: 1rem;
 }
 
-.sec {
+.sec, .About {
   display: flex;
   flex-direction: column;
 }
-.sec .hero {
-  width: 100%;
+.sec .hero, .About .hero {
   display: block;
-  overflow: hidden;
+  overflow: auto;
+  border: none;
 }
-.sec .arows {
+.sec .arows, .About .arows {
   display: flex;
   flex-direction: row;
   justify-content: flex-end;
@@ -108,18 +104,19 @@ body a {
   transform: translateY(-100%);
   border: none;
 }
-.sec .arows .btn-a {
-  width: 4rem;
-  padding: 1rem;
+.sec .arows .btn-a, .About .arows .btn-a {
+  width: -moz-min-content;
+  width: min-content;
+  padding: calc(0.8rem + 0.5vw);
+  margin: 0;
   background-color: hsl(0, 0%, 0%);
   border: none;
 }
-.sec .arows .btn-a:hover {
-  transition: background-color 250ms;
+.sec .arows .btn-a:hover, .About .arows .btn-a:hover {
   background-color: grey;
   cursor: pointer;
 }
-.sec .content {
+.sec .content, .About .content {
   position: inherit;
   padding: 1rem;
   margin: 2rem;
@@ -129,10 +126,10 @@ body a {
   color: hsl(0, 0%, 27%);
   line-height: 1.8;
 }
-.sec .content p {
+.sec .content p, .About .content p {
   color: hsl(0, 0%, 63%);
 }
-.sec .content > a {
+.sec .content > a, .About .content > a {
   letter-spacing: 5px;
   text-align: start;
 }
@@ -156,12 +153,25 @@ body a {
 .hidden {
   display: none;
 }
+.hidden a {
+  display: none;
+}
 
 .visible {
   display: block;
 }
+.visible a {
+  display: block;
+}
+
+.transparent {
+  background-color: transparent;
+}
 
 .h-white {
   background-color: hsl(0, 100%, 100%);
+  color: hsl(0, 0%, 27%);
+}
+.h-white .links {
   color: hsl(0, 0%, 27%);
 }/*# sourceMappingURL=style.css.map */

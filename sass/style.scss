@@ -2,21 +2,26 @@
 @use "mixine" as *;
 @use "variables" as *;
 
+// header {
+//   @include flex-space-between;
+//   margin-left: 1rem;
+// }
 
 .nav-bar {
   position: relative;
   top: 0;
   left: 0;
+  z-index: 1;
   background-color: transparent;
   height: 3rem;
   align-items: center;
-  justify-content: flex-start;
-  gap: 2rem;
+  justify-content: space-between;
+  margin: 0;
   padding: 2rem 1rem;
   color: $White;
+  border: none;
 
   .logo {
-    justify-content: flex-start;
     align-items: center;
   }
 
@@ -33,14 +38,14 @@
 
   .links {
     list-style: none;
-    width: 100%;
+    width: 70%;
     justify-content: flex-end;
-    gap: 3rem;
-
+    border: none;
     background-color: transparent;
 
     li {
       display: block;
+      margin-right: 1rem;
     }
   }
 }
@@ -49,9 +54,9 @@
   @include flex-column;
 
   .hero {
-    width: 100%;
     display: block;
-    overflow: hidden;
+    overflow: auto;
+    border: none;
   }
 
   .arows {
@@ -64,13 +69,14 @@
     border: none;
 
     .btn-a {
-      width: 4rem;
-      padding: 1rem;
+      width: min-content;
+      padding: calc(0.8rem + 0.5vw);
+      margin: 0;
       background-color: $Black;
       border: none;
 
       &:hover {
-        transition: background-color 250ms;
+        //transition: background-color 250ms;
         background-color: grey;
         cursor: pointer;
       }
@@ -116,16 +122,37 @@
   }
 }
 
+.About {
+  @extend .sec;
+}
 
+//navigation bar active state
+//show & hide elements
 .hidden {
   display: none;
+
+  a {
+    display: none;
+  }
 }
 
 .visible {
   display: block;
+
+  a {
+    display: block;
+  }
+}
+
+.transparent {
+  background-color: transparent;
 }
 
 .h-white {
   background-color: $White;
   color: $grey-800;
+
+  .links {
+    color: $grey-800;
+  }
 }

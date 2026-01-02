@@ -10,12 +10,6 @@
   font-style: normal;
 }
 
-html {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
 body {
   font-size: clamp(15px, 1rem + 1vw, 16px);
   height: 100vh;
