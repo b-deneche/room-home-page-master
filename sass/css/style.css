@@ -1,0 +1,167 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=League+Spartan:wght@500..700&family=Noto+Sans+Arabic:wght@100..900&family=Quicksand:wght@300..700&family=Reddit+Mono:wght@200..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Teko:wght@300..700&family=Titillium+Web&display=swap");
+/* colors */
+/* fonts */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "League Spartan", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+html {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-size: clamp(15px, 1rem + 1vw, 16px);
+  height: 100vh;
+  width: 100vw;
+  line-height: 1.6rem;
+}
+body a {
+  text-decoration: none;
+  text-align: center;
+  color: inherit;
+  font-family: inherit;
+}
+
+.header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  display: flex;
+  flex-direction: row;
+}
+.nav-bar .links {
+  display: flex;
+  flex-direction: row;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-bar {
+  position: relative;
+  top: 0;
+  left: 0;
+  background-color: transparent;
+  height: 3rem;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2rem;
+  padding: 2rem 1rem;
+  color: hsl(0, 100%, 100%);
+}
+.nav-bar .logo {
+  justify-content: flex-start;
+  align-items: center;
+}
+.nav-bar .menu_btn {
+  background-color: transparent;
+  border: none;
+  height: -moz-fit-content;
+  height: fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+.nav-bar .menu_btn:hover {
+  cursor: pointer;
+}
+.nav-bar .links {
+  list-style: none;
+  width: 100%;
+  justify-content: flex-end;
+  gap: 3rem;
+  background-color: transparent;
+}
+.nav-bar .links li {
+  display: block;
+}
+
+.sec {
+  display: flex;
+  flex-direction: column;
+}
+.sec .hero {
+  width: 100%;
+  display: block;
+  overflow: hidden;
+}
+.sec .arows {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  background-color: transparent;
+  width: 100%;
+  position: relative;
+  transform: translateY(-100%);
+  border: none;
+}
+.sec .arows .btn-a {
+  width: 4rem;
+  padding: 1rem;
+  background-color: hsl(0, 0%, 0%);
+  border: none;
+}
+.sec .arows .btn-a:hover {
+  transition: background-color 250ms;
+  background-color: grey;
+  cursor: pointer;
+}
+.sec .content {
+  position: inherit;
+  padding: 1rem;
+  margin: 2rem;
+  justify-content: left;
+  align-items: start;
+  text-align: justify;
+  color: hsl(0, 0%, 27%);
+  line-height: 1.8;
+}
+.sec .content p {
+  color: hsl(0, 0%, 63%);
+}
+.sec .content > a {
+  letter-spacing: 5px;
+  text-align: start;
+}
+
+.c-about {
+  letter-spacing: normal;
+  line-height: 2;
+  margin: 4rem;
+  text-align: justify;
+}
+.c-about h2 {
+  text-transform: uppercase;
+  color: hsl(0, 0%, 27%);
+}
+.c-about p {
+  letter-spacing: normal;
+  line-height: 1.2;
+  color: hsl(0, 0%, 63%);
+}
+
+.hidden {
+  display: none;
+}
+
+.visible {
+  display: block;
+}
+
+.h-white {
+  background-color: hsl(0, 100%, 100%);
+  color: hsl(0, 0%, 27%);
+}/*# sourceMappingURL=style.css.map */

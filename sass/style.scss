@@ -1,0 +1,131 @@
+@use "global" as *;
+@use "mixine" as *;
+@use "variables" as *;
+
+
+.nav-bar {
+  position: relative;
+  top: 0;
+  left: 0;
+  background-color: transparent;
+  height: 3rem;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2rem;
+  padding: 2rem 1rem;
+  color: $White;
+
+  .logo {
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .menu_btn {
+    background-color: transparent;
+    border: none;
+    height: fit-content;
+    width: fit-content;
+
+    &:hover {
+      cursor: pointer;
+    }
+  }
+
+  .links {
+    list-style: none;
+    width: 100%;
+    justify-content: flex-end;
+    gap: 3rem;
+
+    background-color: transparent;
+
+    li {
+      display: block;
+    }
+  }
+}
+
+.sec {
+  @include flex-column;
+
+  .hero {
+    width: 100%;
+    display: block;
+    overflow: hidden;
+  }
+
+  .arows {
+    @include flex-row;
+    justify-content: flex-end;
+    background-color: transparent;
+    width: 100%;
+    position: relative;
+    transform: translateY(-100%);
+    border: none;
+
+    .btn-a {
+      width: 4rem;
+      padding: 1rem;
+      background-color: $Black;
+      border: none;
+
+      &:hover {
+        transition: background-color 250ms;
+        background-color: grey;
+        cursor: pointer;
+      }
+    }
+  }
+
+  .content {
+    position: inherit;
+    padding: 1rem;
+    margin: 2rem;
+    justify-content: left;
+    align-items: start;
+    text-align: justify;
+    color: $grey-800;
+    line-height: 1.8;
+
+    p {
+      color: $grey-500;
+    }
+
+    &>a {
+      letter-spacing: 5px;
+      text-align: start;
+    }
+  }
+}
+
+.c-about {
+  letter-spacing: normal;
+  line-height: 2;
+  margin: 4rem;
+  text-align: justify;
+
+  h2 {
+    text-transform: uppercase;
+    color: $grey-800;
+  }
+
+  p {
+    letter-spacing: normal;
+    line-height: 1.2;
+    color: $grey-500;
+  }
+}
+
+
+.hidden {
+  display: none;
+}
+
+.visible {
+  display: block;
+}
+
+.h-white {
+  background-color: $White;
+  color: $grey-800;
+}
