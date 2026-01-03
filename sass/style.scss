@@ -128,11 +128,41 @@
 
 //navigation bar active state
 //show & hide elements
-.hidden {
+.hide {
   display: none;
 
   a {
     display: none;
+  }
+}
+
+.hidden {
+  display: none;
+  height: 0;
+  margin: 0;
+  width: 0;
+  padding: 0;
+  position: absolute;
+
+  .hero {
+    display: none;
+    height: 0;
+  }
+
+  .btn-a {
+    height: 0;
+    display: none;
+  }
+
+  .content {
+    height: 0;
+    display: none;
+  }
+
+  .content>* {
+    display: none;
+    width: 0;
+    height: 0;
   }
 }
 
@@ -154,5 +184,69 @@
 
   .links {
     color: $grey-800;
+  }
+}
+
+
+@media screen and (min-width: 1024px) {
+  .main {
+    display: grid;
+    grid-template-rows: auto;
+    height: fit-content;
+
+    .About {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      width: 100vw;
+
+      img {
+        width: 100%;
+      }
+
+      .c-about {
+        align-self: center;
+        justify-content: center;
+      }
+    }
+
+    .sec {
+      display: flex;
+      flex-direction: row;
+
+      .arows {
+        width: fit-content;
+        display: block;
+        position: relative;
+        transform: translate(0vw, 60.5vh);
+        gap: 0;
+      }
+
+      .content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 30%;
+      }
+    }
+  }
+
+  .nav-bar {
+    justify-content: space-evenly;
+    gap: 1rem;
+    width: 50%;
+
+    .links {
+      width: fit-content;
+      justify-content: flex-end;
+
+      li {
+        display: block;
+
+        a {
+          display: block;
+        }
+      }
+    }
   }
 }

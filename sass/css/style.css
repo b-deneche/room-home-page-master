@@ -150,11 +150,37 @@ body a {
   color: hsl(0, 0%, 63%);
 }
 
-.hidden {
+.hide {
   display: none;
 }
-.hidden a {
+.hide a {
   display: none;
+}
+
+.hidden {
+  display: none;
+  height: 0;
+  margin: 0;
+  width: 0;
+  padding: 0;
+  position: absolute;
+}
+.hidden .hero {
+  display: none;
+  height: 0;
+}
+.hidden .btn-a {
+  height: 0;
+  display: none;
+}
+.hidden .content {
+  height: 0;
+  display: none;
+}
+.hidden .content > * {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 .visible {
@@ -174,4 +200,60 @@ body a {
 }
 .h-white .links {
   color: hsl(0, 0%, 27%);
+}
+
+@media screen and (min-width: 1024px) {
+  .main {
+    display: grid;
+    grid-template-rows: auto;
+    height: -moz-fit-content;
+    height: fit-content;
+  }
+  .main .About {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100vw;
+  }
+  .main .About img {
+    width: 100%;
+  }
+  .main .About .c-about {
+    align-self: center;
+    justify-content: center;
+  }
+  .main .sec, .main .About {
+    display: flex;
+    flex-direction: row;
+  }
+  .main .sec .arows, .main .About .arows {
+    width: -moz-fit-content;
+    width: fit-content;
+    display: block;
+    position: relative;
+    transform: translate(0vw, 60.5vh);
+    gap: 0;
+  }
+  .main .sec .content, .main .About .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+  }
+  .nav-bar {
+    justify-content: space-evenly;
+    gap: 1rem;
+    width: 50%;
+  }
+  .nav-bar .links {
+    width: -moz-fit-content;
+    width: fit-content;
+    justify-content: flex-end;
+  }
+  .nav-bar .links li {
+    display: block;
+  }
+  .nav-bar .links li a {
+    display: block;
+  }
 }/*# sourceMappingURL=style.css.map */
