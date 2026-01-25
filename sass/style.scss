@@ -56,12 +56,18 @@
     display: block;
     overflow: hidden;
     border: none;
+    anchor-name: --arows;
+
   }
 
   .arows {
     @include flex-row;
     justify-content: flex-end;
     background-color: transparent;
+    position-anchor: --arows;
+    left: anchor(top);
+    top: anchor(bottom);
+    height: fit-content;
     width: 100%;
     position: relative;
     transform: translateY(-100%);
@@ -89,13 +95,14 @@
     justify-content: left;
     align-items: start;
     color: $grey-800;
-    line-height: 1.6;
+    line-height: 1.4;
     font-size: calc(1rem + 0.1vw);
 
     p {
       color: $grey-500;
       text-align: justify;
       margin-top: 1rem;
+      line-height: 2;
     }
 
     &>a {
@@ -125,7 +132,7 @@
 
   p {
     letter-spacing: normal;
-    line-height: 1.2;
+    line-height: 2;
     color: $grey-500;
     text-align: justify;
 
@@ -210,6 +217,7 @@
       overflow: hidden;
       align-self: center;
       justify-self: center;
+      anchor-name: --arows;
     }
 
     .sec {
@@ -225,20 +233,20 @@
         justify-content: flex-end;
         background-color: transparent;
         height: fit-content;
-        width: fit-content;
+        width: calc(8vw - 0.5rem);
         position: absolute;
-        top: 60%;
-        right: 0%;
-        transform: translate(0%, -40%);
+        position-anchor: --arows;
+        right: anchor(left);
+        top: anchor(top);
+        bottom: anchor(bottom);
         align-items: center;
         gap: 0;
 
         button {
-          width: 4rem;
+          width: 8rem;
           background-color: $Black;
           height: fit-content;
         }
-
       }
 
       .content {
@@ -249,12 +257,17 @@
 
         width: 40%;
         height: 100%;
+
+        a {
+          text-align: center;
+          line-height: 4;
+        }
       }
     }
 
     .About {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: 35% 1fr 35%;
 
       img {
         width: 100%;
