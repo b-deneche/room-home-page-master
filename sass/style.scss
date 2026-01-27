@@ -2,10 +2,6 @@
 @use "mixine" as *;
 @use "variables" as *;
 
-// header {
-//   @include flex-space-between;
-//   margin-left: 1rem;
-// }
 
 .nav-bar {
   position: relative;
@@ -56,20 +52,16 @@
     display: block;
     overflow: hidden;
     border: none;
-    anchor-name: --arows;
-
   }
 
   .arows {
     @include flex-row;
     justify-content: flex-end;
     background-color: transparent;
-    position-anchor: --arows;
-    left: anchor(top);
-    top: anchor(bottom);
-    height: fit-content;
-    width: 100%;
     position: relative;
+    width: 4rem;
+    height: fit-content;
+    left: calc(100vw - 4rem);
     transform: translateY(-100%);
     border: none;
 
@@ -100,7 +92,7 @@
 
     p {
       color: $grey-500;
-      text-align: justify;
+      text-align: start;
       margin-top: 1rem;
       line-height: 2;
     }
@@ -120,6 +112,16 @@
   }
 }
 
+.About {
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    overflow: hidden;
+  }
+}
+
 .c-about {
   letter-spacing: normal;
   line-height: 2;
@@ -134,13 +136,13 @@
     letter-spacing: normal;
     line-height: 2;
     color: $grey-500;
-    text-align: justify;
+    text-align: start;
 
   }
 }
 
 .About {
-  @extend .sec;
+  @extend %sec !optional;
 }
 
 //navigation bar active state
@@ -217,7 +219,6 @@
       overflow: hidden;
       align-self: center;
       justify-self: center;
-      anchor-name: --arows;
     }
 
     .sec {
@@ -226,24 +227,24 @@
       align-items: center;
       justify-content: center;
 
-
       .arows {
         display: flex;
         align-items: flex-end;
         justify-content: flex-end;
         background-color: transparent;
-        height: fit-content;
-        width: calc(8vw - 0.5rem);
+        height: calc(3vh);
+        width: calc(12.5vw);
         position: absolute;
         position-anchor: --arows;
-        right: anchor(left);
-        top: anchor(top);
+        left: calc(anchor(left) - 2rem);
+        right: calc(anchor(left) + 10vw);
+        top: calc(anchor(bottom) - 3vh);
         bottom: anchor(bottom);
         align-items: center;
         gap: 0;
 
         button {
-          width: 8rem;
+          width: 10vw;
           background-color: $Black;
           height: fit-content;
         }
@@ -254,6 +255,7 @@
         flex-direction: column;
         justify-content: center;
         align-items: center;
+        anchor-name: --arows;
 
         width: 40%;
         height: 100%;
@@ -267,7 +269,7 @@
 
     .About {
       display: grid;
-      grid-template-columns: 35% 1fr 35%;
+      grid-template-columns: 30% 1fr 30%;
 
       img {
         width: 100%;
@@ -301,8 +303,6 @@
       justify-content: flex-end;
 
       li {
-        display: block;
-
         a {
           display: block;
         }

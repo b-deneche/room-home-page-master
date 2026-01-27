@@ -11,7 +11,7 @@
 }
 
 body {
-  font-size: clamp(15px, 1rem + 1vw, 16px);
+  font-size: clamp(0.9rem, 1rem + 1vw, 1rem);
   height: 100vh;
   width: 100vw;
   line-height: 1.6rem;
@@ -84,32 +84,29 @@ body a {
   margin-right: 1rem;
 }
 
-.sec, .About {
+.sec {
   display: flex;
   flex-direction: column;
 }
-.sec .hero, .About .hero {
+.sec .hero {
   display: block;
   overflow: hidden;
   border: none;
-  anchor-name: --arows;
 }
-.sec .arows, .About .arows {
+.sec .arows {
   display: flex;
   flex-direction: row;
   justify-content: flex-end;
   background-color: transparent;
-  position-anchor: --arows;
-  left: anchor(top);
-  top: anchor(bottom);
+  position: relative;
+  width: 4rem;
   height: -moz-fit-content;
   height: fit-content;
-  width: 100%;
-  position: relative;
+  left: calc(100vw - 4rem);
   transform: translateY(-100%);
   border: none;
 }
-.sec .arows .btn-a, .About .arows .btn-a {
+.sec .arows .btn-a {
   width: -moz-min-content;
   width: min-content;
   padding: calc(0.8rem + 0.5vw);
@@ -117,11 +114,11 @@ body a {
   background-color: hsl(0, 0%, 0%);
   border: none;
 }
-.sec .arows .btn-a:hover, .About .arows .btn-a:hover {
+.sec .arows .btn-a:hover {
   background-color: grey;
   cursor: pointer;
 }
-.sec .content, .About .content {
+.sec .content {
   position: inherit;
   padding: 1rem;
   margin: 2rem;
@@ -131,13 +128,13 @@ body a {
   line-height: 1.4;
   font-size: calc(1rem + 0.1vw);
 }
-.sec .content p, .About .content p {
+.sec .content p {
   color: hsl(0, 0%, 63%);
-  text-align: justify;
+  text-align: start;
   margin-top: 1rem;
   line-height: 2;
 }
-.sec .content > a, .About .content > a {
+.sec .content > a {
   letter-spacing: 5px;
   text-align: start;
   color: hsl(0, 0%, 27%);
@@ -145,8 +142,16 @@ body a {
   margin-top: 1rem;
   font-weight: bold;
 }
-.sec .content > a:hover, .About .content > a:hover {
+.sec .content > a:hover {
   text-decoration: underline;
+}
+
+.About img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  overflow: hidden;
 }
 
 .c-about {
@@ -162,7 +167,7 @@ body a {
   letter-spacing: normal;
   line-height: 2;
   color: hsl(0, 0%, 63%);
-  text-align: justify;
+  text-align: start;
 }
 
 .hide {
@@ -230,51 +235,51 @@ body a {
     overflow: hidden;
     align-self: center;
     justify-self: center;
-    anchor-name: --arows;
   }
-  .main .sec, .main .About {
+  .main .sec {
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
   }
-  .main .sec .arows, .main .About .arows {
+  .main .sec .arows {
     display: flex;
     align-items: flex-end;
     justify-content: flex-end;
     background-color: transparent;
-    height: -moz-fit-content;
-    height: fit-content;
-    width: calc(8vw - 0.5rem);
+    height: 3vh;
+    width: 12.5vw;
     position: absolute;
     position-anchor: --arows;
-    right: anchor(left);
-    top: anchor(top);
+    left: calc(anchor(left) - 2rem);
+    right: calc(anchor(left) + 10vw);
+    top: calc(anchor(bottom) - 3vh);
     bottom: anchor(bottom);
     align-items: center;
     gap: 0;
   }
-  .main .sec .arows button, .main .About .arows button {
-    width: 8rem;
+  .main .sec .arows button {
+    width: 10vw;
     background-color: hsl(0, 0%, 0%);
     height: -moz-fit-content;
     height: fit-content;
   }
-  .main .sec .content, .main .About .content {
+  .main .sec .content {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    anchor-name: --arows;
     width: 40%;
     height: 100%;
   }
-  .main .sec .content a, .main .About .content a {
+  .main .sec .content a {
     text-align: center;
     line-height: 4;
   }
   .main .About {
     display: grid;
-    grid-template-columns: 35% 1fr 35%;
+    grid-template-columns: 30% 1fr 30%;
   }
   .main .About img {
     width: 100%;
@@ -302,9 +307,6 @@ body a {
     width: -moz-fit-content;
     width: fit-content;
     justify-content: flex-end;
-  }
-  .nav-bar .links li {
-    display: block;
   }
   .nav-bar .links li a {
     display: block;
