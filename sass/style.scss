@@ -52,6 +52,12 @@
     display: block;
     overflow: hidden;
     border: none;
+    transition: transform ease-in-out 500ms;
+
+    &:active {
+      transform: translateX(20%) scale(1.1);
+    }
+
   }
 
   .arows {
